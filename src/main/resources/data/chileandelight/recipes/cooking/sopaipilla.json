@@ -1,0 +1,23 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "farmersdelight"
+        }
+      ],
+      "recipe": {
+        "type": "minecraft:campfire_cooking",
+        "category": "food",
+        "ingredient": {
+          "item": "chileandelight:pumpkin_dough"
+        },
+        "result": "chileandelight:sopaipilla",
+        "experience": 0.35,
+        "cookingtime": 200
+      }
+    }
+  ]
+}

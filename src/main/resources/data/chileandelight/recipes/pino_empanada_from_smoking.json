@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smoking",
+  "experience": 0.2,
+  "cookingtime": 100,
+  "ingredient": {
+    "item": "chileandelight:raw_pino_empanada"
+  },
+  "result": "chileandelight:pino_empanada"
+}

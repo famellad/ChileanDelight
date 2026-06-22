@@ -1,0 +1,31 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "farmersdelight"
+        }
+      ],
+      "recipe": {
+        "type": "farmersdelight:cooking",
+        "ingredients": [
+          { "item": "farmersdelight:minced_beef" },
+          { "item": "minecraft:potato" },
+          { "item": "minecraft:potato" },
+          { "item": "farmersdelight:onion" },
+          { "item": "minecraft:egg" }
+        ],
+        "result": {
+          "item": "chileandelight:cazuela"
+        },
+        "container": {
+          "item": "minecraft:bowl"
+        },
+        "experience": 1.0,
+        "cookingtime": 200
+      }
+    }
+  ]
+}

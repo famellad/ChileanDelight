@@ -1,0 +1,30 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "farmersdelight"
+        }
+      ],
+      "recipe": {
+        "type": "farmersdelight:cooking",
+        "ingredients": [
+          { "item": "minecraft:wheat" },
+          { "item": "minecraft:wheat" },
+          { "item": "minecraft:wheat" },
+          { "item": "minecraft:wheat" },
+          { "item": "minecraft:wheat" },
+          { "tag": "forge:buckets/water" }
+        ],
+        "result": {
+          "count": 8,
+          "item": "chileandelight:mote"
+        },
+        "experience": 0.5,
+        "cookingtime": 300
+      }
+    }
+  ]
+}

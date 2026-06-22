@@ -1,0 +1,26 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "farmersdelight"
+        }
+      ],
+      "recipe": {
+        "type": "farmersdelight:cooking",
+        "ingredients": [
+          { "item": "minecraft:porkchop" },
+          { "item": "farmersdelight:bacon" },
+          { "item": "minecraft:string" }
+        ],
+        "result": {
+          "item": "chileandelight:huaso_roll"
+        },
+        "experience": 0.8,
+        "cookingtime": 300
+      }
+    }
+  ]
+}
